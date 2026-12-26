@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-  <img src="assets/banner-dark.svg" width="100%" alt="elhabana // interactive systems — Cristian Habana, Unity and C# game developer, 3D and audiovisual creator" />
-</picture>
+<img src="assets/intro.svg" width="100%" alt="Habana — game developer. Unity, C# and 3D. Valencia, Spain" />
 
 <br /><br />
 
@@ -17,35 +13,12 @@
 
 </div>
 
----
+<br />
 
-## `> whoami`
+I'm **Cristian Habana**, a game developer from Valencia, Spain. I like turning a mechanic into something you want to play again.
 
-I'm **Cristian Habana / elhabana**, a game developer working mainly with **Unity and C#**. I combine gameplay programming with 3D and audiovisual creation.
+I work mainly with **Unity and C#**: gameplay, multiplayer and enemy AI. I also model and animate in **Blender**, so I can take an idea from the first prototype to how it looks on screen.
 
-- **Gameplay & systems** — building game logic and reusable, organized architecture.
-- **Multiplayer & game AI** — working on player systems for local, online and AI-controlled play.
-- **3D & animation** — modeling, environments, assets and integration into interactive projects.
-- **Visual & audiovisual** — asset editing, video montage and project presentation content.
-- **Currently building UN-CREDIBLES**, a multiplayer superhero party game.
-- **Additional experience: GTA Roleplay / FiveM** — adapting server assets and visual content, with small script adjustments and occasional Lua.
+Right now I'm building **UN-CREDIBLES**, a superhero party game for up to four players.
 
-> **Open to** game-dev internships, junior roles and collaborations.
-
----
-
-## `> cat ./projects/un-credibles`
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/uncredibles-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/uncredibles-light.svg" />
-  <img src="assets/uncredibles-dark.svg" width="100%" alt="UN-CREDIBLES — four particle heroes brawling. Multiplayer superhero party game, in development." />
-</picture>
-
-<a href="https://www.therookies.co/projects/100977"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-roller-hunter-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-roller-hunter-light.svg" /><img src="assets/card-roller-hunter-dark.svg" width="100%" alt="Roller Hunter — the hero of the trailer's comic, in particles, skates in, hits two demons with slingshot stones, the second from the top of a jump, they burst into particles and he skates off. Skating shooter with roguelike progression. View on The Rookies." /></picture></a>
-
-<a href="https://www.therookies.co/projects/96706"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fps-online-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-fps-online-light.svg" /><img src="assets/card-fps-online-dark.svg" width="100%" alt="FPS Online — two particle soldiers with AKs shoot at each other from behind cover, die in a burst of particles and respawn. Online FPS prototype with synced players. View on The Rookies." /></picture></a>
-
----
-
-<p align="center"><sub><code>&gt; exit</code> · session closed · elhabana // code · create · iterate</sub></p>
+**Open to internships, junior roles and collaborations.**

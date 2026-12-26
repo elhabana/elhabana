@@ -60,10 +60,11 @@ class ProfileTests(unittest.TestCase):
                     self.assertEqual(len(node.get('values').split(';')),len(node.get('keyTimes').split(';')),name)
                 self.assertTrue(node.get('repeatCount')=='indefinite' or node.get('fill')=='freeze',name)
 
-    def test_cards_link_to_rookies(self):
+    def test_readme_shows_only_intro_and_bio(self):
         readme=(ASSETS.parent/'README.md').read_text(encoding='utf-8')
-        for name in cards.render_all():
-            self.assertRegex(readme,r'(?s)<a href="https://www\.therookies\.co/projects/\d+"><picture>(?:(?!</a>).)*'+re.escape(name),name)
+        self.assertIn('assets/intro.svg',readme)
+        ET.parse(ASSETS/'intro.svg')
+        for name in ('card-','uncredibles-','banner-'): self.assertNotIn('assets/'+name,readme)
 
     def test_readme_local_assets(self):
         readme=(ASSETS.parent/'README.md').read_text(encoding='utf-8')

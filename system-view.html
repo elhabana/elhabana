@@ -26,7 +26,7 @@
     .panel-foot { padding: 10px 3px 0; font-size: 12px; }
     .tag { border: 1px solid #2b333f; border-radius: 3px; padding: 5px 9px; }
     .controls { display: flex; align-items: center; gap: 12px; margin-top: 16px; }
-    button { appearance: none; border: 1px solid #7694b5; border-radius: 5px; background: #a9c0dd; color: #10141b; font: inherit; font-size: 13px; font-weight: 700; padding: 10px 14px; cursor: pointer; }
+    button { appearance: none; border: 1px solid #7694b5; border-radius: 5px; background: #a9c0dd; color: #10141b; font: inherit; font-size: 13px; font-weight: 700; padding: 10px 14px; white-space: nowrap; cursor: pointer; }
     button:hover { background: #c7d8ed; } button:focus-visible { outline: 2px solid #e8edf4; outline-offset: 3px; }
     .hint { color: #9ba8ba; font-size: 12px; line-height: 1.4; }
     @media (prefers-color-scheme: light) {
@@ -36,7 +36,7 @@
       .viewport::before, .viewport::after { border-color: #cfd6e0; }
       .crosshair { background: linear-gradient(90deg, transparent calc(50% - .5px), #cfd6e0 calc(50% - .5px), #cfd6e0 calc(50% + .5px), transparent calc(50% + .5px)), linear-gradient(transparent calc(50% - .5px), #cfd6e0 calc(50% - .5px), #cfd6e0 calc(50% + .5px), transparent calc(50% + .5px)); }
       .panel-head strong, .tag { color: #42658d; }.muted, .hint { color: #526277; }
-      button { background: #42658d; color: #fff; border-color: #42658d; } button:hover { background: #2f5278; }
+      button { background: #42658d; color: #fff; border-color: #42658d; } button:hover { background: #2f5278; } button:focus-visible { outline-color: #42658d; }
     }
   </style>
 </head>
@@ -55,7 +55,7 @@
       <div class="panel-foot"><span class="tag">X_X // AVATAR</span><span class="muted">ONLINE</span></div>
     </section>
     <div class="controls">
-      <button id="sound" type="button" aria-pressed="false">🔊 Activar sonido</button>
+      <button id="sound" type="button">🔊 Activar sonido</button>
       <span class="hint" id="status" role="status">Sonará cuando abra la boca.</span>
     </div>
   </main>
@@ -113,7 +113,6 @@
           enabled = true;
           lastChirp = -Infinity;
           button.textContent = '🔇 Silenciar';
-          button.setAttribute('aria-pressed', 'true');
           status.textContent = 'Sonido activado';
         } catch {
           status.textContent = 'El navegador no ha podido activar el audio.';
@@ -121,7 +120,6 @@
       } else {
         enabled = false;
         button.textContent = '🔊 Activar sonido';
-        button.setAttribute('aria-pressed', 'false');
         status.textContent = 'Sonido silenciado';
       }
     });
